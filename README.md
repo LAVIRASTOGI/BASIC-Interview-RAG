@@ -1,5 +1,7 @@
 # RAG pipeline
 
+For the interview-document pipeline, see the [Basic RAG setup and retrieval guide](src/basic_rag/README.md).
+
 TypeScript pipeline that talks to a [Qdrant](https://qdrant.tech/) vector database.
 
 ## 1. Create a Qdrant Cloud account
